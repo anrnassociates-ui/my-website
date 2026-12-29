@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner Portal — ANR Associates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo"><svg class="mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#e07a1f"/><path d="M9 17l4.5 4.5L23 11" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>ANR <span>Associates</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">Firm &amp; Partners</a></li>
+      <li><a href="presence.html">Presence</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="nav-portal active">Partner Portal</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="login-shell">
+    <div class="login-card">
+      <p class="small-label">Partner portal</p>
+      <h2 style="margin-bottom:0.3em;">Coming soon</h2>
+      <p class="prose" style="color:var(--ink-soft); margin-bottom:1.6em;">Secure sign-in for partners and staff will be enabled once the client database and portal are live. This is a placeholder screen only — no data is collected here yet.</p>
+
+      <div class="field">
+        <label for="portal-email">Email</label>
+        <input type="email" id="portal-email" placeholder="you@anrassociates.in" disabled>
+      </div>
+      <div class="field">
+        <label for="portal-password">Password</label>
+        <input type="password" id="portal-password" placeholder="••••••••" disabled>
+      </div>
+      <button class="btn btn-primary" style="width:100%; opacity:0.5; cursor:not-allowed;" disabled>Sign in — not yet available</button>
+
+      <p style="margin-top:22px; font-size:0.9rem; color:var(--ink-soft);">Need something in the meantime? <a href="contact.html" class="text-link">Contact us</a> directly.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-note">This website is for general information only and does not constitute solicitation of professional work. © <span id="year"></span> ANR Associates.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
